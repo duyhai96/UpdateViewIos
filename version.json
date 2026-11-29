@@ -1,14 +1,14 @@
 {
-  "version": "2.5.17",
-  "build_date": "2026-11-28",
+  "version": "2.5.18",
+  "build_date": "2026-11-29",
   "min_version": "2.0.0",
-  "title": "Bản cập nhật v2.5.17 - Tối ưu RAM/CPU khi cắm nhiều máy",
+  "title": "Bản cập nhật v2.5.18 - Dán Unicode/Email nhanh, Rootless sạch & Popup báo Update",
   "changelog": [
-    "Giảm mạnh RAM và CPU khi cắm 6+ máy cùng lúc (backpressure chống tràn hàng đợi QImage)",
-    "Giải mã JPEG thu gọn trực tiếp trong libjpeg và tắt SmoothPixmapTransform cho tile nhỏ",
-    "Tự hạ FPS xuống 5 FPS khi màn hình iPhone tối/khóa để tiết kiệm tài nguyên",
-    "Giới hạn cập nhật nhãn FPS mỗi 0.5s giúp giao diện mượt và phản hồi chuột/phím tức thì"
+    "Tự động hiện popup thông báo & đánh dấu nút khi có bản cập nhật mới",
+    "Sửa dán ký tự Unicode/Ả Rập (vd 'عمار') trên máy Rootless qua ZXTouch UTF-8",
+    "Tối ưu dán email/chuỗi dài theo cụm 5-10 ký tự: vừa nhanh (~0.3s) vừa không rớt chữ",
+    "Bỏ cài pasteboard-utils arm64e trên Rootless (hết báo lỗi đỏ khi cài gói JB) & sửa lỗi UTF-8 WDA trên Windows"
   ],
-  "download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.17/patch_update.zip",
-  "full_download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.17/iOS_SyncMaster_Pro.zip"
+  "download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.18/patch_update.zip",
+  "full_download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.18/iOS_SyncMaster_Pro.zip"
 }
