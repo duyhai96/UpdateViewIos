@@ -1,14 +1,13 @@
 {
-  "version": "2.5.18",
-  "build_date": "2026-11-29",
+  "version": "2.5.19",
+  "build_date": "2026-11-30",
   "min_version": "2.0.0",
-  "title": "Bản cập nhật v2.5.18 - Dán Unicode/Email nhanh, Rootless sạch & Popup báo Update",
+  "title": "Bản cập nhật v2.5.19 - Sửa lỗi tự khởi động lại khi Update bản .exe",
   "changelog": [
-    "Tự động hiện popup thông báo & đánh dấu nút khi có bản cập nhật mới",
-    "Sửa dán ký tự Unicode/Ả Rập (vd 'عمار') trên máy Rootless qua ZXTouch UTF-8",
-    "Tối ưu dán email/chuỗi dài theo cụm 5-10 ký tự: vừa nhanh (~0.3s) vừa không rớt chữ",
-    "Bỏ cài pasteboard-utils arm64e trên Rootless (hết báo lỗi đỏ khi cài gói JB) & sửa lỗi UTF-8 WDA trên Windows"
+    "Sửa triệt để lỗi cập nhật xong ở bản .exe không tự thoát/giải nén và tự khởi động lại",
+    "Thay thế lệnh timeout trong script cập nhật bằng ping & xóa biến _MEIPASS để mở lại app sạch sẽ",
+    "Bao gồm toàn bộ nâng cấp từ v2.5.18 (popup báo update, dán Unicode/Email nhanh, Rootless sạch)"
   ],
-  "download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.18/patch_update.zip",
-  "full_download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.18/iOS_SyncMaster_Pro.zip"
+  "download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.19/patch_update.zip",
+  "full_download_url": "https://github.com/duyhai96/UpdateViewIos/releases/download/v2.5.19/iOS_SyncMaster_Pro.zip"
 }
